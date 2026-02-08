@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    ~ Copyright 2022 The TensorFlow Authors. All Rights Reserved.
+    ~
+    ~ Licensed under the Apache License, Version 2.0 (the "License");
+    ~ you may not use this file except in compliance with the License.
+    ~ You may obtain a copy of the License at
+    ~
+    ~       http://www.apache.org/licenses/LICENSE-2.0
+    ~
+    ~ Unless required by applicable law or agreed to in writing, software
+    ~ distributed under the License is distributed on an "AS IS" BASIS,
+    ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+    ~ See the License for the specific language governing permissions and
+    ~ limitations under the License.
+-->
+<resources>
+    <!-- Primary Brand Colors - Modern Teal/Cyan Palette -->
+    <color name="mp_color_primary">#00838F</color>
+    <color name="mp_color_primary_variant">#4DD0E1</color>
+    <color name="mp_color_primary_dark">#006064</color>
+    <color name="mp_color_primary_light">#B2EBF2</color>
+
+    <!-- Secondary Brand Colors - Vibrant Amber -->
+    <color name="mp_color_secondary">#FFB300</color>
+    <color name="mp_color_secondary_variant">#FF8F00</color>
+
+    <!-- Accent Colors -->
+    <color name="mp_color_accent">#00BFA5</color>
+    <color name="mp_color_error">#EF5350</color>
+    <color name="mp_color_success">#66BB6A</color>
+
+    <!-- Surface Colors -->
+    <color name="toolbar_background">@color/mp_color_primary</color>
+    <color name="ic_launcher_background">#FFFFFF</color>
+    <color name="bottom_sheet_background">#FAFAFA</color>
+    <color name="bottom_nav_background">#FFFFFF</color>
+    <color name="settings_row_background">#FFFFFF</color>
+
+    <!-- Text Colors -->
+    <color name="bottom_sheet_text_color">#37474F</color>
+    <color name="text_primary">#263238</color>
+    <color name="text_secondary">#607D8B</color>
+    <color name="text_hint">#90A4AE</color>
+
+    <!-- Control Button Colors -->
+    <color name="control_button_background">#E0F7FA</color>
+    <color name="control_button_icon">#00838F</color>
+
+    <!-- Result Card Colors -->
+    <color name="result_card_background">#FFFFFF</color>
+    <color name="result_card_border">#E0E0E0</color>
+
+    <!-- FAB Gradient Colors -->
+    <color name="fab_gradient_start">#00BCD4</color>
+    <color name="fab_gradient_end">#00838F</color>
+
+    <!-- Handle/Chevron Color -->
+    <color name="chevron_handle_color">#CFD8DC</color>
+
+    <!-- Navigation Icon States -->
+    <color name="icActive">#FFFFFFFF</color>
+    <color name="icFocused">#DDFFFFFF</color>
+    <color name="icPressed">#AAFFFFFF</color>
+
+    <!-- Overlay Colors -->
+    <color name="overlay_background">#80000000</color>
+    <color name="divider_color">#ECEFF1</color>
+</resources>

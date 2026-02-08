@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="@color/mp_color_primary_variant">
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="@color/control_button_background" />
+            <stroke
+                android:width="1.5dp"
+                android:color="@color/mp_color_primary" />
+        </shape>
+    </item>
+</ripple>

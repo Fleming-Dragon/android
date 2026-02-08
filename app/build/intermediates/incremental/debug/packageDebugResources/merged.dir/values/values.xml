@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="delegate_spinner_titles">
+        <item>CPU</item>
+        <item>GPU</item>
+    </string-array>
+    <color name="bottom_nav_background">#FFFFFF</color>
+    <color name="bottom_sheet_background">#FAFAFA</color>
+    <color name="bottom_sheet_text_color">#37474F</color>
+    <color name="chevron_handle_color">#CFD8DC</color>
+    <color name="control_button_background">#E0F7FA</color>
+    <color name="control_button_icon">#00838F</color>
+    <color name="divider_color">#ECEFF1</color>
+    <color name="fab_gradient_end">#00838F</color>
+    <color name="fab_gradient_start">#00BCD4</color>
+    <color name="icActive">#FFFFFFFF</color>
+    <color name="icFocused">#DDFFFFFF</color>
+    <color name="icPressed">#AAFFFFFF</color>
+    <color name="ic_launcher_background">#FFFFFF</color>
+    <color name="mp_color_accent">#00BFA5</color>
+    <color name="mp_color_error">#EF5350</color>
+    <color name="mp_color_primary">#00838F</color>
+    <color name="mp_color_primary_dark">#006064</color>
+    <color name="mp_color_primary_light">#B2EBF2</color>
+    <color name="mp_color_primary_variant">#4DD0E1</color>
+    <color name="mp_color_secondary">#FFB300</color>
+    <color name="mp_color_secondary_variant">#FF8F00</color>
+    <color name="mp_color_success">#66BB6A</color>
+    <color name="overlay_background">#80000000</color>
+    <color name="result_card_background">#FFFFFF</color>
+    <color name="result_card_border">#E0E0E0</color>
+    <color name="settings_row_background">#FFFFFF</color>
+    <color name="text_hint">#90A4AE</color>
+    <color name="text_primary">#263238</color>
+    <color name="text_secondary">#607D8B</color>
+    <color name="toolbar_background">@color/mp_color_primary</color>
+    <dimen name="bottom_sheet_control_btn_size">44dp</dimen>
+    <dimen name="bottom_sheet_control_text_side_margin">12dp</dimen>
+    <dimen name="bottom_sheet_default_row_margin">12dp</dimen>
+    <dimen name="bottom_sheet_padding">16dp</dimen>
+    <dimen name="bottom_sheet_peek_height">56dp</dimen>
+    <dimen name="bottom_sheet_spinner_delegate_min_width">160dp</dimen>
+    <dimen name="bottom_sheet_spinner_model_min_width">240dp</dimen>
+    <dimen name="bottom_sheet_text_size">16sp</dimen>
+    <dimen name="card_corner_radius">12dp</dimen>
+    <dimen name="card_elevation">4dp</dimen>
+    <dimen name="card_padding">16dp</dimen>
+    <dimen name="fab_margin">16dp</dimen>
+    <dimen name="round_button_medium">64dp</dimen>
+    <dimen name="spacing_large">24dp</dimen>
+    <dimen name="spacing_medium">16dp</dimen>
+    <dimen name="spacing_small">8dp</dimen>
+    <dimen name="stroke_small">4dp</dimen>
+    <integer name="bottom_sheet_control_text_min_ems">3</integer>
+    <string name="alt_bottom_sheet_chevron">Bottom sheet expandable indicator</string>
+    <string name="alt_bottom_sheet_max_results_button_minus">Decreasing
+        maximum recognized results button</string>
+    <string name="alt_bottom_sheet_max_results_button_plus">Increasing maximum recognized results
+        button</string>
+    <string name="alt_bottom_sheet_thread_button_minus">Decrease the number of threads used</string>
+    <string name="alt_bottom_sheet_thread_button_plus">Increase the number of threads used</string>
+    <string name="alt_bottom_sheet_threshold_button_minus">Decreasing
+        threshold of recognized hand gesture results button</string>
+    <string name="alt_bottom_sheet_threshold_button_plus">Increasing
+        threshold of recognized hand gesture results button</string>
+    <string name="app_name">MP Gesture Recognizer</string>
+    <string name="label_delegate">Delegate</string>
+    <string name="label_fps">Frames per Second</string>
+    <string name="label_hand_detection_confidence_threshold">Detection
+        Threshold</string>
+    <string name="label_hand_presence_confidence_threshold">Presence
+        Threshold</string>
+    <string name="label_hand_tracking_confidence_threshold">Tracking
+        Threshold</string>
+    <string name="label_inference_time">Inference Time</string>
+    <string name="media_pipe">MediaPipe</string>
+    <string name="menu_camera">Camera</string>
+    <string name="menu_gallery">Gallery</string>
+    <string name="tv_gallery_placeholder">Click + to add an image or a video
+        to begin running the gesture recognizer.</string>
+    <style name="AppThemeProgressStyle">
+        <item name="colorAccent">@color/mp_color_primary_variant</item>
+    </style>
+    <style name="BottomSheetSpinnerItemStyle" parent="Widget.AppCompat.Light.DropDownItem.Spinner">
+        <item name="android:textSize">@dimen/bottom_sheet_text_size</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+    <style name="ControlButtonStyle">
+        <item name="android:background">@drawable/bg_control_button</item>
+        <item name="android:padding">8dp</item>
+        <item name="android:tint">@color/mp_color_primary</item>
+        <item name="android:scaleType">centerInside</item>
+    </style>
+    <style name="ResultCardStyle">
+        <item name="android:background">@drawable/bg_result_card</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:layout_marginBottom">8dp</item>
+        <item name="android:elevation">2dp</item>
+    </style>
+    <style name="SectionLabelStyle">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">@dimen/bottom_sheet_text_size</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+    <style name="SettingsRowStyle">
+        <item name="android:background">@drawable/bg_settings_row</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:layout_marginTop">8dp</item>
+        <item name="android:elevation">1dp</item>
+    </style>
+    <style name="ShapeAppearance.App.BottomSheet" parent="ShapeAppearance.MaterialComponents.LargeComponent">
+        <item name="cornerSizeTopLeft">24dp</item>
+        <item name="cornerSizeTopRight">24dp</item>
+        <item name="cornerSizeBottomLeft">0dp</item>
+        <item name="cornerSizeBottomRight">0dp</item>
+    </style>
+    <style name="Theme.GestureRecognizer" parent="Theme.MaterialComponents.Light.NoActionBar">
+        
+        <item name="colorPrimary">@color/mp_color_primary</item>
+        <item name="colorPrimaryVariant">@color/mp_color_primary_variant</item>
+        <item name="colorPrimaryDark">@color/mp_color_primary_dark</item>
+        
+        <item name="colorSecondary">@color/mp_color_secondary</item>
+        <item name="colorSecondaryVariant">@color/mp_color_secondary_variant</item>
+        <item name="colorError">@color/mp_color_error</item>
+        
+        <item name="android:statusBarColor">@color/mp_color_primary_dark</item>
+        <item name="android:navigationBarColor">@color/bottom_nav_background</item>
+        
+        <item name="colorSurface">@color/bottom_sheet_background</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        
+        <item name="floatingActionButtonStyle">@style/Widget.App.FloatingActionButton</item>
+        
+        <item name="bottomSheetStyle">@style/Widget.App.BottomSheet</item>
+    </style>
+    <style name="ValueTextStyle">
+        <item name="android:textColor">@color/mp_color_primary</item>
+        <item name="android:textSize">@dimen/bottom_sheet_text_size</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+    <style name="Widget.App.BottomNavigationView" parent="Widget.MaterialComponents.BottomNavigationView">
+        <item name="backgroundTint">@color/bottom_nav_background</item>
+        <item name="itemIconTint">@color/bottom_nav_item_color</item>
+        <item name="itemTextColor">@color/bottom_nav_item_color</item>
+        <item name="labelVisibilityMode">labeled</item>
+        <item name="elevation">8dp</item>
+    </style>
+    <style name="Widget.App.BottomSheet" parent="Widget.MaterialComponents.BottomSheet">
+        <item name="backgroundTint">@color/bottom_sheet_background</item>
+        <item name="shapeAppearance">@style/ShapeAppearance.App.BottomSheet</item>
+    </style>
+    <style name="Widget.App.FloatingActionButton" parent="Widget.MaterialComponents.FloatingActionButton">
+        <item name="backgroundTint">@color/mp_color_primary</item>
+        <item name="tint">@android:color/white</item>
+        <item name="elevation">8dp</item>
+        <item name="pressedTranslationZ">12dp</item>
+        <item name="rippleColor">@color/mp_color_primary_light</item>
+    </style>
+</resources>

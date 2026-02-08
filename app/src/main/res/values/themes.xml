@@ -1,0 +1,71 @@
+<!--
+       ~ Copyright 2022 The TensorFlow Authors. All Rights Reserved.
+       ~
+       ~ Licensed under the Apache License, Version 2.0 (the "License");
+       ~ you may not use this file except in compliance with the License.
+       ~ You may obtain a copy of the License at
+       ~
+       ~       http://www.apache.org/licenses/LICENSE-2.0
+       ~
+       ~ Unless required by applicable law or agreed to in writing, software
+       ~ distributed under the License is distributed on an "AS IS" BASIS,
+       ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+       ~ See the License for the specific language governing permissions and
+       ~ limitations under the License.
+-->
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.GestureRecognizer" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/mp_color_primary</item>
+        <item name="colorPrimaryVariant">@color/mp_color_primary_variant</item>
+        <item name="colorPrimaryDark">@color/mp_color_primary_dark</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/mp_color_secondary</item>
+        <item name="colorSecondaryVariant">@color/mp_color_secondary_variant</item>
+        <item name="colorError">@color/mp_color_error</item>
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor">@color/mp_color_primary_dark</item>
+        <item name="android:navigationBarColor">@color/bottom_nav_background</item>
+        <!-- Surface colors -->
+        <item name="colorSurface">@color/bottom_sheet_background</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <!-- FAB styling -->
+        <item name="floatingActionButtonStyle">@style/Widget.App.FloatingActionButton</item>
+        <!-- Bottom Sheet styling -->
+        <item name="bottomSheetStyle">@style/Widget.App.BottomSheet</item>
+    </style>
+
+    <!-- Custom FAB Style -->
+    <style name="Widget.App.FloatingActionButton" parent="Widget.MaterialComponents.FloatingActionButton">
+        <item name="backgroundTint">@color/mp_color_primary</item>
+        <item name="tint">@android:color/white</item>
+        <item name="elevation">8dp</item>
+        <item name="pressedTranslationZ">12dp</item>
+        <item name="rippleColor">@color/mp_color_primary_light</item>
+    </style>
+
+    <!-- Custom Bottom Sheet Style -->
+    <style name="Widget.App.BottomSheet" parent="Widget.MaterialComponents.BottomSheet">
+        <item name="backgroundTint">@color/bottom_sheet_background</item>
+        <item name="shapeAppearance">@style/ShapeAppearance.App.BottomSheet</item>
+    </style>
+
+    <!-- Bottom Sheet Shape -->
+    <style name="ShapeAppearance.App.BottomSheet" parent="ShapeAppearance.MaterialComponents.LargeComponent">
+        <item name="cornerSizeTopLeft">24dp</item>
+        <item name="cornerSizeTopRight">24dp</item>
+        <item name="cornerSizeBottomLeft">0dp</item>
+        <item name="cornerSizeBottomRight">0dp</item>
+    </style>
+
+    <!-- Bottom Navigation Style -->
+    <style name="Widget.App.BottomNavigationView" parent="Widget.MaterialComponents.BottomNavigationView">
+        <item name="backgroundTint">@color/bottom_nav_background</item>
+        <item name="itemIconTint">@color/bottom_nav_item_color</item>
+        <item name="itemTextColor">@color/bottom_nav_item_color</item>
+        <item name="labelVisibilityMode">labeled</item>
+        <item name="elevation">8dp</item>
+    </style>
+</resources>
